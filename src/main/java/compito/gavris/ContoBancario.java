@@ -1,5 +1,7 @@
 package compito.gavris;
 
+import java.util.ArrayList;
+
 /**
  * Classe che rappresenta un conto bancario.
  */
@@ -17,6 +19,11 @@ public class ContoBancario {
      * Il saldo del conto bancario.
      */
     protected Double saldo;
+
+    /**
+     * La lista dei movimenti del conto bancario.
+     */
+    protected ArrayList<String> movimenti;
 
     /**
      * Costruttore che inizializza il conto bancario con un IBAN e un saldo.
@@ -84,6 +91,9 @@ public class ContoBancario {
      * Conto Bancario:
      * IBAN: IT12X0542811101000000123
      * Saldo: 1000.0 EUR
+     * Ultimo Movimento:
+     * - deposito di 100 EUR
+     * 
      * ```
      * 
      * @return una rappresentazione stringa del conto bancario, inclusivo di IBAN e
@@ -91,7 +101,17 @@ public class ContoBancario {
      */
     @Override
     public String toString() {
-        return "Conto Bancario: \n" + "IBAN: " + iban + "\n" + "Saldo: " + saldo + "€ \n";
+        return "Conto Bancario: \n" + "IBAN: " + iban + "\n" + "Saldo: " + saldo + "€ \n" + "ultimo movimento: "
+                + movimenti.getLast() + "€\n";
     }
 
+    /**
+     * Restituisce gli ultimi n movimenti del conto bancario.
+     * 
+     * @param n - il numero di movimenti da restituire
+     * @return gli ultimi n movimenti del conto bancario
+     */
+    public ArrayList<String> getMovimenti(int n) {
+        return movimenti;
+    }
 }
