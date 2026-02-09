@@ -6,16 +6,16 @@ package compito.gavris;
 public class ContoBancario {
 
     /**
-     * protected {@Link String} iban
+     * 
      * L'IBAN del conto bancario.
      */
 
+    protected String iban;
+
     /**
-     * protected double saldo
+     * 
      * Il saldo del conto bancario.
      */
-
-    protected String iban;
     protected Double saldo;
 
     /**
@@ -45,22 +45,21 @@ public class ContoBancario {
 
     /**
      * Restituisce il numero del conto bancario.
+     * 
      * @return il numero del conto bancario
      */
     public String getIban() {
         return iban;
     }
 
-
     /**
      * Restituisce il saldo del conto bancario.
+     * 
      * @return il saldo del conto bancario
      */
     public Double getSaldo() {
         return saldo;
     }
-
-
 
     /**
      * Preleva una somma di denaro dal conto bancario, decrementando il saldo
@@ -76,8 +75,6 @@ public class ContoBancario {
         }
     }
 
-
-
     /**
      * Restituisce una rappresentazione stringa del conto bancario. Include l'IBAN e
      * il saldo. La rappresentazione stringa e' formattata per essere facile da
@@ -88,7 +85,9 @@ public class ContoBancario {
      * IBAN: IT12X0542811101000000123
      * Saldo: 1000.0 EUR
      * ```
-     * @return una rappresentazione stringa del conto bancario, inclusivo di IBAN e saldo
+     * 
+     * @return una rappresentazione stringa del conto bancario, inclusivo di IBAN e
+     *         saldo
      */
     @Override
     public String toString() {
